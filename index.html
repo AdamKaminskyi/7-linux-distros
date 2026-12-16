@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <meta
+      name="description"
+      content="Przegląd siedmiu popularnych dystrybucji Linuxa: Ubuntu, Linux Mint, Debian, Fedora, Arch Linux, CachyOS i NixOS – opisy, porównanie i ankieta."
+    />
+    <meta
+      name="keywords"
+      content="Linux, dystrybucje, Ubuntu, Debian, Fedora, Arch, NixOS, CachyOS, Linux Mint, system operacyjny"
+    />
+    <meta name="author" content="Imię Nazwisko" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Top 7 Dystrybucji Linuxa</title>
+  </head>
+  <body>
+    <header id="page-header">
+      <div id="logo">
+        <span class="logo-mark" aria-hidden="true">&gt;_</span>
+        <h1>7 Dystrybucji Linuxa</h1>
+      </div>
+    </header>
+
+    <nav id="topnav" aria-label="Menu główne">
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        aria-label="Pokaż lub ukryj menu"
+      />
+      <label for="menu-toggle" class="burger">☰ Menu</label>
+      <ul>
+        <li><a href="#intro">Wstęp</a></li>
+        <li><a href="#gallery">Galeria</a></li>
+        <li><a href="#ubuntu">Ubuntu</a></li>
+        <li><a href="#linux-mint">Mint</a></li>
+        <li><a href="#debian">Debian</a></li>
+        <li><a href="#fedora">Fedora</a></li>
+        <li><a href="#arch-linux">Arch</a></li>
+        <li><a href="#cachyos">CachyOS</a></li>
+        <li><a href="#nixos">NixOS</a></li>
+        <li><a href="#comparison">Porównanie</a></li>
+        <li><a href="#survey">Ankieta</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <article>
+        <section id="intro">
+          <h2>Wstęp</h2>
+          <p>
+            Linux nie jest jednym systemem operacyjnym, lecz rodziną rozwiązań
+            zbudowanych wokół tego samego jądra. Poszczególne dystrybucje różnią
+            się menedżerem pakietów, częstotliwością aktualizacji, domyślnym
+            środowiskiem graficznym oraz filozofią projektowania.
+          </p>
+          <p class="lead-muted">
+            Niezależnie od tego, czy szukasz stabilnego środowiska do pracy,
+            systemu na starszy komputer, czy narzędzia dającego pełną kontrolę
+            nad konfiguracją, poniższe siedem dystrybucji dobrze pokazuje
+            różnorodność świata Linuksa — od klasycznych systemów biurowych i
+            serwerowych po nowoczesne podejścia do wydajności i zarządzania
+            konfiguracją.
+          </p>
+        </section>
+
+        <section id="about-linux">
+          <h2>Czym jest dystrybucja?</h2>
+          <p>
+            Dystrybucja to gotowy zestaw: jądro Linuxa, narzędzia systemowe,
+            menedżer pakietów, środowisko graficzne i oprogramowanie użytkowe.
+            Dzięki temu nie trzeba składać systemu ręcznie, a każda dystrybucja
+            może realizować inną wizję – od prostoty po pełną kontrolę. Więcej
+            informacji znajdziesz na stronie
+            <a
+              href="https://www.kernel.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >kernel.org</a
+            >
+            lub w <a href="#comparison">tabeli porównawczej</a> poniżej.
+          </p>
+          <p>Przy porównywaniu dystrybucji warto zwrócić uwagę na:</p>
+          <ul>
+            <li>
+              <strong>środowisko graficzne</strong> – GNOME, KDE Plasma,
+              Cinnamon i inne (Jest najważniejsie dla większości ludzi),
+            </li>
+            <li>
+              <strong>model wydań</strong> – stałe wersje lub rolling release,
+            </li>
+            <li>
+              <strong>menedżer pakietów</strong> – sposób instalacji i
+              aktualizacji programów,
+            </li>
+            <li>
+              <strong>wsparcie społeczności</strong> – dokumentacja, fora,
+              poradniki.
+            </li>
+          </ul>
+        </section>
+
+        <section id="gallery">
+          <h2>Galeria</h2>
+          <p>
+            Prawie każda dystrybucja Linuxa może być spersonalizowana, na dole
+            są tylko przykłady jak mogą wyglądać, w prawie każdej dystrybucji
+            można zmienić środowisko graficzne, np. z GNOME na KDE Plasma lub
+            Hyprland.
+          </p>
+
+          <div class="gallery">
+            <button
+              type="button"
+              class="gallery-button gallery-prev"
+              aria-label="Poprzednie zdjęcie"
+            >
+              <svg
+                width="1em"
+                height="1em"
+                viewBox="0 0 256 256"
+                data-icon="caret-left"
+              >
+                <symbol id="ai:local:caret-left">
+                  <path
+                    fill="currentColor"
+                    d="M165.66 202.34a8 8 0 0 1-11.32 11.32l-80-80a8 8 0 0 1 0-11.32l80-80a8 8 0 0 1 11.32 11.32L91.31 128Z"
+                  ></path>
+                </symbol>
+                <use href="#ai:local:caret-left"></use>
+              </svg>
+            </button>
+            <div class="gallery-clip">
+              <div class="slides">
+                <figure>
+                  <img src="./assets/ubuntu_desktop.jpg" alt="Ubuntu" />
+                  <figcaption>Ubuntu</figcaption>
+                </figure>
+                <figure>
+                  <img src="./assets/mint-desktop.png" alt="Linux Mint" />
+                  <figcaption>Linux Mint</figcaption>
+                </figure>
+                <figure>
+                  <img src="./assets/debian-desktop.jpg" alt="Debian" />
+                  <figcaption>Debian</figcaption>
+                </figure>
+                <figure>
+                  <img src="./assets/fedora-desktop.jpg" alt="Fedora" />
+                  <figcaption>Fedora</figcaption>
+                </figure>
+                <figure>
+                  <video autoplay loop>
+                    <source src="./assets/arch-flicko.mp4" type="video/mp4" />
+                  </video>
+                  <figcaption>
+                    Arch Linux z
+                    <a href="https://github.com/flickowoa/zephyr">Zephyr</a>
+                  </figcaption>
+                </figure>
+                <figure>
+                  <img
+                    src="./assets/cachyos-noctailia-shell.webp"
+                    alt="CachyOS + Noctailia"
+                  />
+                  <figcaption>
+                    CachyOS z
+                    <a href="https://noctalia.dev/">Noctailia Shell</a>
+                  </figcaption>
+                </figure>
+                <figure>
+                  <img src="./assets/nixos-desktop.jpg" alt="NixOS" />
+                  <figcaption>NixOS</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="gallery-button gallery-next"
+              aria-label="Następne zdjęcie"
+            >
+              <svg
+                width="1em"
+                height="1em"
+                viewBox="0 0 256 256"
+                data-icon="caret-right"
+              >
+                <symbol id="ai:local:caret-right">
+                  <path
+                    fill="currentColor"
+                    d="m181.66 133.66-80 80a8 8 0 0 1-11.32-11.32L164.69 128 90.34 53.66a8 8 0 0 1 11.32-11.32l80 80a8 8 0 0 1 0 11.32"
+                  ></path>
+                </symbol>
+                <use href="#ai:local:caret-right"></use>
+              </svg>
+            </button>
+          </div>
+        </section>
+
+        <section id="distributions">
+          <h2>Przegląd 7 dystrybucji</h2>
+
+          <section id="ubuntu">
+            <img
+              class="distro-img"
+              src="./assets/ubuntu_logo.png"
+              alt="Ubuntu"
+              loading="lazy"
+            />
+            <div>
+              <h3>
+                <span>1. Ubuntu</span>
+                <span class="tag">LTS &amp; Uniwersalność</span>
+              </h3>
+              <p>
+                Jedna z najpopularniejszych dystrybucji na świecie, ceniona za
+                przystępność, szerokie wsparcie społeczności oraz regularne
+                wydania LTS (Long Term Support), które otrzymują aktualizacje
+                bezpieczeństwa przez kilka lat. Dobrze sprawdza się zarówno na
+                biurkach początkujących użytkowników, jak i na serwerach oraz w
+                środowiskach chmurowych.
+              </p>
+              <p style="margin-top: 0.75rem">
+                Domyślnie oferuje dopracowany pulpit GNOME, łatwy proces
+                instalacji oraz ogromną liczbę poradników i gotowych paczek
+                oprogramowania od zewnętrznych producentów. Dla wielu osób to
+                najprostszy punkt wejścia do ekosystemu Linuksa bez rezygnacji z
+                nowoczesnych narzędzi.
+              </p>
+            </div>
+
+            <div class="specs-grid">
+              <div class="spec-box">
+                <span class="spec-label">Cykl wydawniczy</span>
+                <span class="spec-value">Co 6 mies. / LTS co 2 lata</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Menedżer pakietów</span>
+                <span class="spec-value">APT + Snap</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Baza</span>
+                <span class="spec-value">Debian (niezależny rozwój)</span>
+              </div>
+            </div>
+
+            <ul>
+              <li>
+                <strong>Dla kogo:</strong> osoby zaczynające przygodę z Linuksem
+                oraz zespoły szukające przewidywalnego cyklu wydawniczego.
+              </li>
+              <li>
+                <strong>Mocne strony:</strong> ogromna baza poradników, wsparcie
+                komercyjne (Canonical) i łatwa dostępność oprogramowania.
+              </li>
+              <li>
+                <strong>Na co zwrócić uwagę:</strong> silna integracja pakietów
+                Snap, która budzi mieszane opinie wśród części użytkowników.
+              </li>
+              <li>
+                <strong>Strona oficjalna:</strong>
+                <a
+                  href="https://ubuntu.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >ubuntu.com</a
+                >
+              </li>
+            </ul>
+          </section>
+
+          <section id="linux-mint">
+            <img
+              class="distro-img"
+              src="./assets/mint-logo.png"
+              alt="Linux Mint"
+              loading="lazy"
+            />
+            <div>
+              <h3>
+                <span>2. Linux Mint</span>
+                <span class="tag">Klasyczny Pulpit</span>
+              </h3>
+              <p>
+                Dystrybucja bazująca na Ubuntu (lub w wersji LMDE bezpośrednio
+                na Debianie), zaprojektowana z myślą o wygodzie,
+                przewidywalności i klasycznej ergonomii pulpitu. Szczególnie
+                popularne środowisko Cinnamon oferuje układ znany użytkownikom
+                tradycyjnych systemów okienkowych — z dolnym panelem, menu
+                aplikacji i intuicyjnymi ustawieniami.
+              </p>
+              <p style="margin-top: 0.75rem">
+                Mint stawia na spójność i brak nagłych rewolucji w interfejsie.
+                Po instalacji użytkownik dostaje kompletny zestaw narzędzi do
+                codziennej pracy, przeglądania sieci i multimediów, a system
+                domyślnie unika narzucania pakietów Snap.
+              </p>
+            </div>
+
+            <div class="specs-grid">
+              <div class="spec-box">
+                <span class="spec-label">Środowiska</span>
+                <span class="spec-value">Cinnamon, MATE, Xfce</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Menedżer pakietów</span>
+                <span class="spec-value">APT + Flatpak</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Baza</span>
+                <span class="spec-value">Ubuntu LTS / Debian (LMDE)</span>
+              </div>
+            </div>
+
+            <ul>
+              <li>
+                <strong>Dla kogo:</strong> osoby przesiadające się z Windowsa
+                oraz szukające gotowego do pracy systemu tuż po instalacji.
+              </li>
+              <li>
+                <strong>Mocne strony:</strong> intuicyjny interfejs, świetne
+                narzędzia systemowe (np. Timeshift) i nacisk na prostotę.
+              </li>
+              <li>
+                <strong>Na co zwrócić uwagę:</strong> nowsze wersje programów
+                pojawiają się wolniej niż w dystrybucjach rolling release.
+              </li>
+              <li>
+                <strong>Strona oficjalna:</strong>
+                <a
+                  href="https://linuxmint.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >linuxmint.com</a
+                >
+              </li>
+            </ul>
+          </section>
+
+          <section id="debian">
+            <img
+              class="distro-img"
+              src="./assets/debian-logo.png"
+              alt="Debian"
+              loading="lazy"
+            />
+            <div>
+              <h3>
+                <span>3. Debian</span>
+                <span class="tag">Stabilność &amp; Fundament</span>
+              </h3>
+              <p>
+                Jeden z najstarszych i najbardziej wpływowych projektów
+                linuksowych, rozwijany przez społeczność i słynący z
+                rygorystycznych testów oraz wysokiej stabilności. Stanowi
+                fundament dla dziesiątek innych dystrybucji i jest powszechnie
+                wykorzystywany na serwerach, VPS-ach oraz w infrastrukturze
+                sieciowej.
+              </p>
+              <p style="margin-top: 0.75rem">
+                Wersja <em>Stable</em> priorytetowo traktuje niezawodność i
+                przewidywalność działania, dzięki czemu raz skonfigurowany
+                system może pracować miesiącami lub latami bez niespodzianek.
+                Jednocześnie osoby chcące świeższych pakietów mogą korzystać z
+                gałęzi <em>Testing</em> lub <em>Unstable</em>.
+              </p>
+            </div>
+
+            <div class="specs-grid">
+              <div class="spec-box">
+                <span class="spec-label">Gałęzie</span>
+                <span class="spec-value">Stable, Testing, Unstable</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Menedżer pakietów</span>
+                <span class="spec-value">APT (<code>.deb</code>)</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Architektury</span>
+                <span class="spec-value">Szerokie wsparcie sprzętu</span>
+              </div>
+            </div>
+
+            <ul>
+              <li>
+                <strong>Dla kogo:</strong> administratorów serwerów oraz
+                użytkowników ceniących stabilność ponad najnowsze wersje.
+              </li>
+              <li>
+                <strong>Mocne strony:</strong> ogromne repozytoria, wysoka
+                niezawodność i niezależność od jednej firmy.
+              </li>
+              <li>
+                <strong>Na co zwrócić uwagę:</strong> starsze wersje pakietów w
+                gałęzi Stable mogą wymagać Flatpaka lub kontenerów dla nowych
+                aplikacji.
+              </li>
+              <li>
+                <strong>Strona oficjalna:</strong>
+                <a
+                  href="https://www.debian.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >www.debian.org</a
+                >
+              </li>
+            </ul>
+          </section>
+
+          <section id="fedora">
+            <img
+              class="distro-img"
+              src="./assets/fedora_logo.png"
+              alt="Fedora"
+              loading="lazy"
+            />
+            <div>
+              <h3>
+                <span>4. Fedora</span>
+                <span class="tag">Nowoczesne Technologie</span>
+              </h3>
+              <p>
+                Dystrybucja wspierana przez firmę Red Hat, łącząca stosunkowo
+                świeże pakiety z przemyślaną integracją nowoczesnych technologii
+                systemowych. Często wyznacza kierunek zmian w ekosystemie
+                Linuksa — od Waylanda i PipeWire po nowsze rozwiązania z zakresu
+                bezpieczeństwa i zarządzania systemem.
+              </p>
+              <p style="margin-top: 0.75rem">
+                Fedora utrzymuje dobry balans między aktualnością a spójnością:
+                otrzymujesz nowe wersje środowisk graficznych i narzędzi
+                deweloperskich bez ciągłego ryzyka rozbicia systemu, jak bywa w
+                bardziej eksperymentalnych konfiguracjach. Dostępna jest też w
+                wariantach niezmiennych (Atomic/Silverblue).
+              </p>
+            </div>
+
+            <div class="specs-grid">
+              <div class="spec-box">
+                <span class="spec-label">Cykl wydawniczy</span>
+                <span class="spec-value">Co ~6 miesięcy</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Menedżer pakietów</span>
+                <span class="spec-value">DNF (<code>.rpm</code>)</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Wyróżnik</span>
+                <span class="spec-value"
+                  >Świeży stack &amp; bezpieczeństwo</span
+                >
+              </div>
+            </div>
+
+            <ul>
+              <li>
+                <strong>Dla kogo:</strong> programistów i entuzjastów nowych
+                funkcji, którzy chcą uniknąć ręcznego składania systemu.
+              </li>
+              <li>
+                <strong>Mocne strony:</strong> aktualne pakiety, dopracowany
+                GNOME/KDE oraz silne wsparcie dla nowoczesnych standardów.
+              </li>
+              <li>
+                <strong>Na co zwrócić uwagę:</strong> krótszy cykl wsparcia
+                poszczególnych wydań (ok. 13 miesięcy) wymaga regularnych
+                aktualizacji.
+              </li>
+              <li>
+                <strong>Strona oficjalna:</strong>
+                <a
+                  href="https://fedoraproject.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >fedoraproject.org</a
+                >
+              </li>
+            </ul>
+          </section>
+
+          <section id="arch-linux">
+            <img
+              class="distro-img"
+              src="./assets/arch_logo.png"
+              alt="Arch Linux"
+              loading="lazy"
+            />
+            <div>
+              <h3>
+                <span>5. Arch Linux</span>
+                <span class="tag">Rolling Release &amp; Kontrola</span>
+              </h3>
+              <p>
+                Lekka, elastyczna dystrybucja oparta na modelu
+                <em>rolling release</em>, w którym pakiety są aktualizowane na
+                bieżąco. Zamiast instalować z góry narzucony zestaw programów,
+                budujesz system zgodnie z własną wizją — wybierając konkretne
+                środowisko, usługi i narzędzia.
+              </p>
+              <p style="margin-top: 0.75rem">
+                Ogromną siłą Archa jest jego dokumentacja (Arch Wiki), która
+                często służy jako źródło wiedzy także użytkownikom innych
+                dystrybucji, oraz repozytorium AUR (Arch User Repository) z
+                setkami tysięcy skryptów budujących oprogramowanie ze źródeł lub
+                gotowych paczek.
+              </p>
+            </div>
+
+            <div class="specs-grid">
+              <div class="spec-box">
+                <span class="spec-label">Model aktualizacji</span>
+                <span class="spec-value">Rolling release</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Menedżer pakietów</span>
+                <span class="spec-value">pacman + AUR</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Filozofia</span>
+                <span class="spec-value">Prostota i pełna kontrola</span>
+              </div>
+            </div>
+
+            <ul>
+              <li>
+                <strong>Dla kogo:</strong> średnio zaawansowanych i
+                zaawansowanych użytkowników chcących rozumieć, jak działa ich
+                system.
+              </li>
+              <li>
+                <strong>Wyróżnik:</strong> obszerna dokumentacja (Arch Wiki)
+                oraz ogromne repozytorium AUR.
+              </li>
+              <li>
+                <strong>Na co zwrócić uwagę:</strong> ciągłe aktualizacje
+                wymagają czytania komunikatów przed aktualizacją i dbania o
+                kopie zapasowe.
+              </li>
+              <li>
+                <strong>Strona oficjalna:</strong>
+                <a
+                  href="https://archlinux.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >archlinux.org</a
+                >
+              </li>
+            </ul>
+          </section>
+
+          <section id="cachyos">
+            <img
+              class="distro-img"
+              src="./assets/cachyos-logo.png"
+              alt="CachyOS"
+              loading="lazy"
+            />
+            <div>
+              <h3>
+                <span>6. CachyOS</span>
+                <span class="tag">Wydajność &amp; Responsywność</span>
+              </h3>
+              <p>
+                Nowoczesna dystrybucja wywodząca się z ekosystemu Archa,
+                nastawiona na wysoką wydajność i responsywność. Wykorzystuje
+                m.in. pakiety kompilowane z myślą o nowszych architekturach
+                procesorów (np. <code>x86-64-v3</code> / <code>v4</code>) oraz
+                dopracowane harmonogramowanie zadań i warianty jąder.
+              </p>
+              <p style="margin-top: 0.75rem">
+                Dzięki wygodnemu instalatorowi i gotowym profilom konfiguracji
+                pozwala wejść w świat inspirowany Archem szybciej niż klasyczna
+                instalacja od zera. Chętnie wybierają ją osoby grające na
+                Linuksie oraz użytkownicy pracujący na wymagającym sprzęcie.
+              </p>
+            </div>
+
+            <div class="specs-grid">
+              <div class="spec-box">
+                <span class="spec-label">Model aktualizacji</span>
+                <span class="spec-value">Rolling release (ekosystem Arch)</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Menedżer pakietów</span>
+                <span class="spec-value">pacman + zoptymalizowane repo</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Główny cel</span>
+                <span class="spec-value">Niskie opóźnienia i wydajność</span>
+              </div>
+            </div>
+
+            <ul>
+              <li>
+                <strong>Dla kogo:</strong> graczy oraz użytkowników szukających
+                maksymalnej płynności działania na współczesnym sprzęcie.
+              </li>
+              <li>
+                <strong>Wyróżnik:</strong> optymalizacje pod nowe CPU, warianty
+                jąder i prostszy start w świecie Archa.
+              </li>
+              <li>
+                <strong>Na co zwrócić uwagę:</strong> jako projekt rozwijany
+                szybko i oparty na rolling release, wymaga bieżącego utrzymania
+                jak każdy system tego typu.
+              </li>
+              <li>
+                <strong>Strona oficjalna:</strong>
+                <a
+                  href="https://cachyos.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >cachyos.org</a
+                >
+              </li>
+            </ul>
+          </section>
+
+          <section id="nixos">
+            <img
+              class="distro-img"
+              src="./assets/nixos-logo.png"
+              alt="NixOS"
+              loading="lazy"
+            />
+            <div>
+              <h3>
+                <span>7. NixOS</span>
+                <span class="tag">Deklaratywność &amp; Powtarzalność</span>
+              </h3>
+              <p>
+                Dystrybucja oparta na deklaratywnym i powtarzalnym zarządzaniu
+                konfiguracją za pomocą menedżera pakietów Nix. Zamiast ręcznie
+                klikać ustawienia i modyfikować losowe pliki po całym systemie,
+                opisujesz pożądany stan systemu w plikach konfiguracyjnych.
+              </p>
+              <p style="margin-top: 0.75rem">
+                Każda zmiana tworzy nową generację systemu. Jeśli nowa
+                konfiguracja lub aktualizacja sprawi problem, możesz jednym
+                wyborem przy starcie systemu wrócić do poprzedniego, w pełni
+                działającego stanu — a identyczne środowisko łatwo odtworzyć na
+                kolejnej maszynie.
+              </p>
+            </div>
+
+            <div class="specs-grid">
+              <div class="spec-box">
+                <span class="spec-label">Konfiguracja</span>
+                <span class="spec-value">Deklaratywna (język Nix)</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Menedżer pakietów</span>
+                <span class="spec-value">Nix (izolowane pakiety)</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-label">Kluczowa cecha</span>
+                <span class="spec-value">Atomowe zmiany i rollback</span>
+              </div>
+            </div>
+
+            <ul>
+              <li>
+                <strong>Dla kogo:</strong> osób ceniących powtarzalność
+                środowisk, automatyzację i bezpieczne eksperymenty z
+                konfiguracją.
+              </li>
+              <li>
+                <strong>Wyróżnik:</strong> atomowe aktualizacje, łatwe cofanie
+                zmian i odtwarzalne środowiska deweloperskie.
+              </li>
+              <li>
+                <strong>Na co zwrócić uwagę:</strong> bardziej stroma krzywa
+                uczenia się na początku ze względu na odmienny model pracy.
+              </li>
+              <li>
+                <strong>Strona oficjalna:</strong>
+                <a
+                  href="https://nixos.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >nixos.org</a
+                >
+              </li>
+            </ul>
+          </section>
+        </section>
+
+        <section id="comparison">
+          <h2>Porównanie dystrybucji</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Dystrybucja</th>
+                  <th>Model wydań</th>
+                  <th>Menedżer pakietów</th>
+                  <th>Pulpit</th>
+                  <th>Poziom trudności</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ubuntu</td>
+                  <td>Co 6 mies. / LTS co 2 lata</td>
+                  <td>APT, Snap</td>
+                  <td>GNOME</td>
+                  <td>Niski</td>
+                </tr>
+                <tr>
+                  <td>Linux Mint</td>
+                  <td>Oparty na Ubuntu LTS</td>
+                  <td>APT, Flatpak</td>
+                  <td>Cinnamon</td>
+                  <td>Niski</td>
+                </tr>
+                <tr>
+                  <td>Debian</td>
+                  <td>Stable co ok. 2 lata</td>
+                  <td>APT</td>
+                  <td>GNOME (domyślnie)</td>
+                  <td>Średni</td>
+                </tr>
+                <tr>
+                  <td>Fedora</td>
+                  <td>Co ok. 6 mies.</td>
+                  <td>DNF, Flatpak</td>
+                  <td>GNOME</td>
+                  <td>Średni</td>
+                </tr>
+                <tr>
+                  <td>Arch Linux</td>
+                  <td>Rolling release</td>
+                  <td>pacman</td>
+                  <td>Do wyboru</td>
+                  <td>Wysoki</td>
+                </tr>
+                <tr>
+                  <td>CachyOS</td>
+                  <td>Rolling release</td>
+                  <td>pacman</td>
+                  <td>KDE Plasma i inne</td>
+                  <td>Średni / wysoki</td>
+                </tr>
+                <tr>
+                  <td>NixOS</td>
+                  <td>Co 6 mies. + unstable</td>
+                  <td>Nix</td>
+                  <td>Do wyboru</td>
+                  <td>Wysoki</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Jak wybrać dystrybucję?</h3>
+          <ol>
+            <li>
+              Określ, do czego będzie służył system (praca, gry, serwer, nauka).
+            </li>
+            <li>
+              Oceń swoje doświadczenie i czas, który chcesz poświęcić na
+              konfigurację.
+            </li>
+            <li>
+              Zdecyduj, czy wolisz stabilność, czy najnowsze wersje programów.
+            </li>
+            <li>
+              Przetestuj wybrany system w trybie Live lub na maszynie
+              wirtualnej.
+            </li>
+            <li>
+              Zrób kopię zapasową danych i dopiero wtedy zainstaluj system na
+              stałe.
+            </li>
+          </ol>
+        </section>
+
+        <section id="survey">
+          <h2>Ankieta</h2>
+          <form id="survey-form" action="#" method="post">
+            <label
+              >Imię
+              <input
+                type="text"
+                name="username"
+                required
+                maxlength="40"
+                placeholder="np. Anna"
+            /></label>
+            <fieldset>
+              <legend>Czy używasz Linuxa?</legend>
+              <label><input type="radio" name="use" value="yes" />Tak</label>
+              <label><input type="radio" name="use" value="no" />Nie</label>
+            </fieldset>
+            <fieldset>
+              <legend>Twój poziom zaawansowania</legend>
+              <label
+                ><input type="radio" name="level" value="beginner" required />
+                Początkujący</label
+              >
+              <label
+                ><input type="radio" name="level" value="intermediate" />
+                Średniozaawansowany</label
+              >
+              <label
+                ><input type="radio" name="level" value="advanced" />
+                Zaawansowany</label
+              >
+            </fieldset>
+            <label
+              >Ulubiona dystrybucja
+              <select name="distro">
+                <option value="">— wybierz —</option>
+                <option>Ubuntu</option>
+                <option>Linux Mint</option>
+                <option>Debian</option>
+                <option>Fedora</option>
+                <option>Arch Linux</option>
+                <option>CachyOS</option>
+                <option>NixOS</option>
+                <option>Inna</option>
+              </select>
+            </label>
+            <fieldset>
+              <legend>Do czego używasz systemu?</legend>
+              <label
+                ><input type="checkbox" name="usage" value="office" /> Praca
+                biurowa</label
+              >
+              <label
+                ><input type="checkbox" name="usage" value="programming" />
+                Programowanie</label
+              >
+              <label
+                ><input type="checkbox" name="usage" value="gaming" />
+                Gry</label
+              >
+              <label
+                ><input type="checkbox" name="usage" value="servers" />
+                Serwery</label
+              >
+            </fieldset>
+            <div class="buttons">
+              <button type="submit">Wyślij</button
+              ><button type="reset">Wyczyść</button>
+            </div>
+            <p id="result" role="status"></p>
+          </form>
+        </section>
+      </article>
+
+      <aside>
+        <nav id="toc" aria-label="Spis treści">
+          <span>Spis treści</span>
+          <ul>
+            <li><a href="#intro">Wstęp</a></li>
+            <li><a href="#gallery">Galeria</a></li>
+            <li>
+              <a href="#distributions">Dystrybucje</a>
+              <ul>
+                <li><a href="#ubuntu">Ubuntu</a></li>
+                <li><a href="#linux-mint">Mint</a></li>
+                <li><a href="#debian">Debian</a></li>
+                <li><a href="#fedora">Fedora</a></li>
+                <li><a href="#arch-linux">Arch</a></li>
+                <li><a href="#cachyos">CachyOS</a></li>
+                <li><a href="#nixos">NixOS</a></li>
+              </ul>
+            </li>
+            <li><a href="#comparison">Porównanie</a></li>
+            <li><a href="#survey">Ankieta</a></li>
+          </ul>
+        </nav>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
